@@ -1,0 +1,58 @@
+
+\documentclass[letterpaper,11pt]{article}
+
+
+% Choose theme, e.g. black, RedViolet, ForestGreen, MidnightBlue, Blue
+\def\theme{MidnightBlue}
+
+\usepackage{simplecv}
+
+% Additional packages for header format
+\usepackage{tabularx}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+
+% Header information commands (customize these as needed)
+\newcommand{\name}{April Michele Knill} % Your Name
+\newcommand{\course}{Your Program} % Your Program
+\newcommand{\roll}{xxxxxxx} % Your Roll No.
+\newcommand{\phone}{3144259260} % Your Phone Number
+\newcommand{\emaila}{april.knill@moore.sc.edu} %Email 1
+\newcommand{\emailb}{} %Email 2 (optional)
+
+\boldname{Knill}{April}{A.}
+
+\begin{document}
+
+%----------HEADING-----------------
+\parbox{2.35cm}{%
+\includegraphics[width=2.3cm,clip]{usc.png}
+}
+\parbox{\dimexpr\linewidth-2.8cm\relax}{
+\begin{tabularx}{\linewidth}{L r} \\
+  \textbf{\Large \name} & E-mail: \href{mailto:\emaila}{\emaila} \\
+  {Sonoco International Business Department} & \href{https://scholar.google.com/citations?user=QrSm_wsAAAAJ\&hl=en}{Google Scholar} \\
+  {Moore School of Business} & \href{https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=384290}{SSRN} \\
+  {University of South Carolina} & \href{https://www.researchgate.net/}{Research Gate} \\
+  {1014 Greene Street, Columbia, SC 29208} & \href{https://sc.academia.edu/AprilKnill}{Academia}
+\end{tabularx}
+}
+
+\import{sections/}{areasofinterest.tex}
+\import{sections/}{education.tex}
+\import{sections/}{employment.tex}
+\import{sections/}{awards.tex}
+\import{sections/}{editorialduties.tex}
+\import{sections/}{publications.tex}
+\import{sections/}{nonrefereed.tex}
+\import{sections/}{workingpapers.tex}
+\import{sections/}{worksinprogress.tex}
+\import{sections/}{mediamentions.tex}
+\import{sections/}{teaching.tex}
+\import{sections/}{service.tex}
+\import{sections/}{memberships.tex}
+\import{sections/}{conferencepresentations.tex}
+\import{sections/}{invitedpresentations.tex}
+
+\end{document}
